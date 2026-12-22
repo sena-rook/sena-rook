@@ -1,0 +1,6 @@
+/.env
+*.pem
+*.key
+*.pfx
+*.asc
+!/*.public.asc
